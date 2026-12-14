@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vy Hoang | International Supply Chain, Trade Compliance &amp; B2B Operations</title>
+<meta name="description" content="Vy Hoang, import and sourcing specialist in Ho Chi Minh City. BMU and lifting equipment sourcing from China, Vietnam export sales, import documentation and trade support for US, EU and Australian businesses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0F172A;--blue:#1E3A8A;--teal:#0D9488;--bg:#FFFFFF;--alt:#F8FAFC;--ink:#0F172A;--mute:#475569;--line:#E2E8F0;--card:#FFFFFF;--on-navy:#F8FAFC;--teal-text:#0F766E;--navy-bg:#0F172A;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1220;--alt:#0F172A;--ink:#F1F5F9;--mute:#94A3B8;--line:#1E293B;--card:#111C33;--teal-text:#2DD4BF;--navy-bg:#0A1020;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B1220;--alt:#0F172A;--ink:#F1F5F9;--mute:#94A3B8;--line:#1E293B;--card:#111C33;--teal-text:#2DD4BF;--navy-bg:#0A1020;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.12;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+h3{font-size:21px}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.alt{background:var(--alt)}
+.lead{color:var(--mute);max-width:62ch;margin-bottom:40px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:4px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font:700 18px "Bricolage Grotesque",sans-serif;text-decoration:none}
+.links{display:flex;gap:22px;align-items:center;font-size:15px;overflow-x:auto}
+.links a{text-decoration:none;color:var(--mute);white-space:nowrap}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 16px "Source Sans 3",sans-serif;padding:13px 22px;border-radius:8px;text-decoration:none;background:var(--blue);color:#fff}
+.btn:hover{background:var(--navy)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--teal)}
+.btn.sm{padding:8px 16px;font-size:15px}
+.links .btn{color:#fff}
+.hero{padding:72px 0 80px}
+.hero .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,60px);margin-bottom:20px}
+.hero .sub{font-size:19px;color:var(--mute);max-width:56ch;margin-bottom:28px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border-top:1px solid var(--line)}
+.metrics div{padding:20px 20px 0 0}
+.metrics b{display:block;font:700 30px "Bricolage Grotesque",sans-serif;color:var(--teal-text)}
+.metrics span{font-size:14px;color:var(--mute);line-height:1.35;display:block}
+.photo{margin:0}
+.photo img{width:100%;max-width:380px;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;margin-left:auto}
+.photo figcaption{font-size:14px;color:var(--mute);margin-top:10px;max-width:380px;margin-left:auto}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+blockquote{margin:0;border-left:3px solid var(--teal);padding-left:20px}
+blockquote p{font-size:19px;line-height:1.5}
+blockquote footer{padding:12px 0 0;text-align:left;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 40px}
+.svc{border-top:3px solid var(--teal);padding-top:18px}
+.svc p{color:var(--mute);margin-top:10px}
+.svc ul{margin:14px 0 0;padding-left:18px;color:var(--mute);font-size:15.5px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tab{background:transparent;border:1px solid var(--line);color:var(--mute);padding:8px 16px;border-radius:99px;font:600 15px "Source Sans 3",sans-serif;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--navy-bg);color:#fff;border-color:var(--navy-bg)}
+.cases{display:grid;gap:20px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px}
+.case[hidden]{display:none}
+.case .tag{font-size:14px;color:var(--teal-text);font-weight:600;margin-bottom:6px}
+.case .ctx{color:var(--mute);margin:8px 0 18px}
+.par{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.par div{border-left:2px solid var(--line);padding-left:14px}
+.par div:last-child{border-color:var(--teal)}
+.par h4{margin:0 0 4px;font:700 15px "Bricolage Grotesque",sans-serif}
+.par p{font-size:15.5px;color:var(--mute)}
+.par div:last-child p{color:var(--ink)}
+.roi{display:grid;grid-template-columns:1fr 1fr;gap:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:32px}
+.field{margin-bottom:18px}
+.field label{display:flex;justify-content:space-between;font-weight:600;font-size:15px;margin-bottom:6px}
+.field output{color:var(--teal-text)}
+input[type=range]{width:100%;accent-color:var(--teal)}
+.out{background:var(--navy-bg);color:var(--on-navy);border-radius:10px;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.out b{display:block;font:700 34px "Bricolage Grotesque",sans-serif;color:#5EEAD4}
+.out span{font-size:14px;color:#94A3B8}
+.fine{font-size:13.5px;color:var(--mute);margin-top:12px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about ul{list-style:none;padding:0;margin:0}
+.about li{padding:12px 0;border-bottom:1px solid var(--line)}
+.about li small{display:block;color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{border:1px solid var(--line);padding:5px 12px;border-radius:6px;font-size:15px;background:var(--card)}
+.cta{background:var(--navy-bg);color:var(--on-navy)}
+.cta h2{max-width:20ch}
+.cta .lead{color:#94A3B8}
+.cta .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+form{display:grid;gap:12px}
+input[type=text],input[type=email],textarea{width:100%;padding:12px 14px;border-radius:8px;border:1px solid #334155;background:#0B1220;color:#F1F5F9;font:inherit}
+.cta .btn{background:var(--teal);color:#042F2E}
+.cta .btn:hover{background:#14B8A6}
+.contact a{display:block;padding:10px 0;border-bottom:1px solid #1E293B;text-decoration:none;color:#CBD5E1}
+.contact a:hover{color:#5EEAD4}
+#msg{font-size:15px;min-height:1.4em;color:#5EEAD4}
+footer{padding:24px 0;font-size:14px;color:var(--mute);text-align:center}
+@media(max-width:860px){.hero .grid,.cols,.par,.roi,.about,.cta .grid,.quotes{grid-template-columns:1fr}.photo img,.photo figcaption{margin-left:0}.links a:not(.btn){display:none}section{padding:64px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">Vy Hoang</a>
+<div class="links"><a href="#services">Services</a><a href="#cases">Case studies</a><a href="#roi">DEM/DET estimator</a><a href="#feedback">Feedback</a><a href="#about">Credentials</a><a class="btn sm" href="#contact">Book a call</a></div></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="grid">
+<div>
+<h1>International Supply Chain, Trade Compliance &amp; B2B Operations Specialist</h1>
+<p class="sub">Helping US, EU, and Australian businesses streamline cross-border sourcing from Vietnam and China, handle import documentation, and keep shipments on schedule.</p>
+<div class="row"><a class="btn" href="#contact">Book a Discovery Call</a><a class="btn ghost" href="#cases">See case studies</a></div>
+</div>
+<figure class="photo"><img src="vhtp.jpg" alt="Portrait of Vy Hoang" width="520" height="649" onerror="this.closest('figure').style.display='none'"><figcaption>Based in Ho Chi Minh City, Vietnam. Available across US, EU and Australian time zones.</figcaption></figure>
+</div>
+<div class="metrics">
+<div><b>35 Containers</b><span>Delivered in 3 months (B2B export sales to South Korea)</span></div>
+<div><b>2.7 Years</b><span>Hands-on trade and logistics experience</span></div>
+<div><b>~90 Containers</b><span>Import-planned for 3 Ho Chi Minh City projects at Liftec since June 2026</span></div>
+</div>
+</div></header>
+
+<section class="alt" id="services"><div class="wrap">
+<h2>Four ways I work with you</h2>
+<p class="lead">Each service stands alone, and they combine well. Most clients start with one and add another once the first is running.</p>
+<div class="cols">
+<div class="svc"><h3>BMU &amp; Lifting Equipment Sourcing</h3><p>Sourcing support for building maintenance units and lifting equipment, drawing on a supplier network across Asia and Europe.</p>
+<ul><li>Mid-range BMU equipment and spare parts from China, Malaysia and Spain</li><li>Motors and steel wire ropes from the Netherlands and Germany</li><li>Custom-dimension BMU accessories (pins, restraints, sockets) from Chinese factories</li><li>Tower cranes, construction hoists and their spare parts from Chinese manufacturers</li></ul></div>
+<div class="svc"><h3>Vietnam Sourcing &amp; B2B Business Development</h3><p>Reliable suppliers and buyers on the ground in Vietnam.</p>
+<ul><li>Finding suppliers, checking product quality and purchasing</li><li>Finding buyers and running export sales, including South Korea</li><li>Market entry support for wood-based and agricultural commodities</li><li>Sales and trading support: buyer outreach, quotations, order follow-up</li></ul></div>
+<div class="svc"><h3>Import-Export Documentation &amp; Freight Coordination</h3><p>Clean documents and correct duties, shipment after shipment.</p>
+<ul><li>Incoterms (FOB/CIF) and HS Code classification</li><li>VKFTA preferential duties and C/O</li><li>B/L, commercial invoice, packing list, customs clearance</li><li>Air and sea freight sales and forwarder coordination, mainly Vietnam–China and Vietnam–Korea lanes</li></ul></div>
+<div class="svc"><h3>Shipment Tracking Sheets</h3><p>One place to see every shipment, payment and deadline.</p>
+<ul><li>Google Sheets and Excel trackers for shipments and payments</li><li>Deadline reminders with Apps Script</li><li>Landed cost sheets</li></ul></div>
+</div></div></section>
+
+<section id="cases"><div class="wrap">
+<h2>Case studies</h2>
+<p class="lead">Real work, shown as problem, action and result. Filter by type.</p>
+<div class="tabs" role="tablist" aria-label="Filter case studies">
+<button class="tab" role="tab" aria-selected="true" data-f="all">All</button>
+<button class="tab" role="tab" aria-selected="false" data-f="export">Export sales</button>
+<button class="tab" role="tab" aria-selected="false" data-f="ops">Operations</button>
+</div>
+<div class="cases">
+<article class="case" data-c="export"><div class="tag">Export sales: biomass products to South Korea</div>
+<h3>Winning South Korean trading buyers for compressed acacia biomass</h3>
+<p class="ctx">Self-directed B2B sales of compressed acacia sawdust blocks and compressed acacia wood-shaving blocks.</p>
+<div class="par"><div><h4>Problem</h4><p>Growing export volume depended on finding the product and winning new trading-company buyers in South Korea.</p></div>
+<div><h4>Action</h4><p>Found suppliers, inspected product quality, purchased the goods, found the buyers independently and ran the sales process end to end, inside an import-export company.</p></div>
+<div><h4>Result</h4><p>Delivered <b>35 containers within 3 months</b>.</p></div></div></article>
+<article class="case" data-c="ops"><div class="tag">Operations: industrial equipment</div>
+<h3>Import planning for lifting equipment (Liftec Vietnam)</h3>
+<p class="ctx">Supply chain for lifting equipment (tower cranes, hoists) imported for major construction contractors, including customs clearance and logistics payments.</p>
+<div class="par"><div><h4>Problem</h4><p>Many parties and many documents, with factory shipping documents often arriving just before the vessel and booking slots lost to late requests.</p></div>
+<div><h4>Action</h4><p>Planned imports for 3 projects in Ho Chi Minh City since June 2026, about 90 containers in total. Prepared import documents, verified HS codes and tariffs, and followed shipments through booking, arrival and customs clearance.</p></div>
+<div><h4>Result</h4><p>Customs clearance typically completed within 24 hours of arrival, so customs was not a bottleneck. I also analyzed where shipments were delayed (late factory documents and shipping bookings) and proposed fixes.</p></div></div></article>
+<article class="case" data-c="ops"><div class="tag">Export sales and freight: coconut products, Vietnam to Turkey</div>
+<h3>Keeping a shipment sold after the buyer changed mid-transit</h3>
+<p class="ctx">Coconut-product shipment from Vietnam, handled with a freight forwarder and two Vietnamese-owned buyers based abroad.</p>
+<div class="par"><div><h4>Problem</h4><p>The cargo was already on its way to a Turkish consignee when the buyer changed to a company in France.</p></div>
+<div><h4>Action</h4><p>Worked with the freight forwarder and kept both buyers aligned while the consignee was changed.</p></div>
+<div><h4>Result</h4><p>The shipment was sold successfully instead of being stranded in transit, at a price adjusted with the new buyer.</p></div></div></article>
+</div></div></section>
+
+<section class="alt" id="roi"><div class="wrap">
+<h2>DEM/DET exposure estimator</h2>
+<p class="lead">Port storage fees add up quietly. Enter your own numbers to see the yearly exposure and what better deadline tracking could avoid.</p>
+<div class="roi">
+<div>
+<div class="field"><label for="a">Containers per month <output id="ao"></output></label><input id="a" type="range" min="2" max="100" value="20"></div>
+<div class="field"><label for="b">Share of containers hit by DEM/DET <output id="bo"></output></label><input id="b" type="range" min="0" max="50" value="10"></div>
+<div class="field"><label for="c">Average DEM/DET cost per container (USD) <output id="co"></output></label><input id="c" type="range" min="100" max="2000" step="50" value="600"></div>
+<div class="field"><label for="d">Share of those charges you could prevent <output id="do"></output></label><input id="d" type="range" min="10" max="90" step="5" value="50"></div>
+</div>
+<div class="out" aria-live="polite">
+<div><b id="r1">$0</b><span>Estimated yearly DEM/DET exposure</span></div>
+<div><b id="r2">$0</b><span>Estimated yearly amount avoidable</span></div>
+</div></div>
+<p class="fine">Illustrative calculator. Results depend entirely on the inputs you choose; the prevention share is your own assumption.</p>
+</div></section>
+
+<section id="feedback"><div class="wrap">
+<h2>What my supervisors say</h2>
+<p class="lead">Feedback from the people I work with day to day.</p>
+<div class="quotes">
+<blockquote><p>“I see that she works well and fast. She also has a drive to keep improving.”</p><footer>Truong Van Cuong, Team Leader</footer></blockquote>
+<blockquote><p>“Vy is quick, picks things up fast and keeps things under good control. She has strong potential to work professionally in purchasing and planning.”</p><footer>Mr. Yoo, Director</footer></blockquote>
+</div></div></section>
+
+<section id="about"><div class="wrap about">
+<div><h2>Education &amp; credentials</h2>
+<ul>
+<li><b>Bachelor of Business Management</b><small>University of Economics Ho Chi Minh City (UEH). Thesis on supply chain risk management in inbound import operations.</small></li>
+<li><b>TOEIC 610 (IIG Vietnam, Nov 2026)</b><small>Listening and Reading, valid to Nov 2028.</small></li>
+<li><b>Languages</b><small>Vietnamese (native), English (business), German (basic), Thai (basic).</small></li>
+</ul></div>
+<div><h2>Tech stack</h2><p class="lead" style="margin-bottom:0">Tools I use to keep trade data accurate and visible.</p>
+<div class="chips"><span>Google Apps Script</span><span>Advanced Excel / Google Sheets</span><span>Customs / HS Tariff Systems</span><span>Gamma</span><span>Canva</span></div></div>
+</div></section>
+
+<section class="cta" id="contact"><div class="wrap grid">
+<div><h2>Looking for a reliable boots-on-the-ground Trade Ops partner in Vietnam?</h2>
+<p class="lead">Tell me about your lanes, products and current pain points. Available part-time or project-based, across US, EU and Australian time zones. Rates: contact for rates.</p>
+<div class="contact"><a id="lEmail" href="mailto:vhtp.work@gmail.com">vhtp.work@gmail.com</a><a id="lIn" href="https://www.linkedin.com/in/ho%C3%A0ng-ph%C6%B0%C6%A1ng-vy-956349278/" target="_blank" rel="noopener">LinkedIn: Vy Hoang</a><a id="lWa" href="https://wa.me/84974501167" target="_blank" rel="noopener">WhatsApp: +84 974 501 167</a></div></div>
+<form id="f" novalidate>
+<input type="text" id="n" placeholder="Your name" aria-label="Your name" autocomplete="name">
+<input type="email" id="m" placeholder="Work email" aria-label="Work email" autocomplete="email">
+<textarea id="t" rows="4" placeholder="What are you shipping, and where is it going?" aria-label="Message"></textarea>
+<div class="row"><button class="btn" type="button" id="intro">Schedule a 15-Min Intro Call</button></div>
+<div id="msg" role="status"></div>
+</form></div></section>
+<footer>© 2026 Vy Hoang (Hoàng Thị Phương Vy) · Ho Chi Minh City, Vietnam</footer>
+
+<script>
+var CONTACT={email:"vhtp.work@gmail.com",linkedin:"https://www.linkedin.com/in/ho%C3%A0ng-ph%C6%B0%C6%A1ng-vy-956349278/",whatsapp:"+84974501167"};
+(function(){
+var $=function(i){return document.getElementById(i)};
+var tabs=document.querySelectorAll(".tab"),cases=document.querySelectorAll(".case");
+tabs.forEach(function(t){t.addEventListener("click",function(){
+tabs.forEach(function(x){x.setAttribute("aria-selected",x===t)});
+cases.forEach(function(c){c.hidden=!(t.dataset.f==="all"||c.dataset.c===t.dataset.f)});});});
+var usd=function(n){return "$"+Math.round(n).toLocaleString("en-US")};
+function calc(){
+var v={};["a","b","c","d"].forEach(function(k){v[k]=+$(k).value});
+$("ao").textContent=v.a;$("bo").textContent=v.b+"%";$("co").textContent=usd(v.c);$("do").textContent=v.d+"%";
+var x=v.a*12*(v.b/100)*v.c;
+$("r1").textContent=usd(x);$("r2").textContent=usd(x*v.d/100);}
+["a","b","c","d"].forEach(function(k){$(k).addEventListener("input",calc)});calc();
+if(CONTACT.email)$("lEmail").href="mailto:"+CONTACT.email;
+if(CONTACT.linkedin)$("lIn").href=CONTACT.linkedin;
+if(CONTACT.whatsapp)$("lWa").href="https://wa.me/"+CONTACT.whatsapp.replace(/\D/g,"");
+function send(subject){
+var m=$("msg");
+if(!$("n").value.trim()||!/^\S+@\S+\.\S+$/.test($("m").value)){m.textContent="Add your name and a valid work email first.";return}
+location.href="mailto:"+CONTACT.email+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent($("t").value+"\n\n"+$("n").value+" ("+$("m").value+")");
+m.textContent="Opening your email app.";}
+$("intro").addEventListener("click",function(){send("15-minute intro call request")});
+})();
+</script>
+</body>
+</html>
